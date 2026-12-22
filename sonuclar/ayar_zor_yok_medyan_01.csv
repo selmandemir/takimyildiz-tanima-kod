@@ -1,0 +1,10 @@
+tohum,basari,merkez_hata,aci_hata,gorus_hata,eslesen,bulunan,dogru_yildiz,yanlis_yildiz,kacan_yildiz,gercek_con,bulunan_con,sure
+1001,1,0.0074,0.018,0.017,10,18,10,8,33,Pav,Pav,3.11
+1013,1,0.0550,0.025,-0.092,9,15,8,7,22,Cyg,Cyg,4.88
+1025,0,NaN,NaN,NaN,0,8,3,5,11,Dor,-,2.37
+1037,0,NaN,NaN,NaN,0,11,4,7,10,Ari,-,14.46
+1049,0,NaN,NaN,NaN,0,11,5,6,18,Peg,-,19.02
+1061,0,NaN,NaN,NaN,0,16,4,12,6,Crv,-,20.26
+1073,1,0.0042,0.055,-0.003,11,20,11,9,35,Cha,Cha,1.36
+1085,1,0.0043,0.018,0.009,9,17,9,8,18,Ser,Ser,0.67
+1097,1,0.0003,0.006,0.005,17,26,17,9,38,Mus,Mus,0.55

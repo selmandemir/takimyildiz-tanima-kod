@@ -1,0 +1,9 @@
+tohum,basari,merkez_hata,aci_hata,gorus_hata,eslesen,bulunan,dogru_yildiz,yanlis_yildiz,kacan_yildiz,gercek_con,bulunan_con,sure
+5006,1,0.0184,0.012,0.035,22,129,23,106,3,Tau,Tau,1.97
+5018,1,0.0037,0.008,-0.007,20,181,23,158,4,For,For,31.43
+5030,1,0.0078,0.076,-0.004,25,163,27,136,5,Aur,Aur,3.38
+5042,0,NaN,NaN,NaN,0,144,8,136,0,Cam,-,31.12
+5054,1,0.0043,0.005,0.010,21,161,22,139,7,Ser,Ser,31.13
+5066,0,NaN,NaN,NaN,0,144,7,137,3,Scl,-,30.44
+5078,0,NaN,NaN,NaN,0,148,11,137,4,Leo,-,30.62
+5090,1,0.0461,0.053,-0.027,21,146,23,123,11,Peg,Peg,30.38
